@@ -45,7 +45,7 @@ The `load_to_postgres.py` script:
 5. Uses these IDs as foreign keys in `fact_listings`
 6. Keeps missing values as `NULL` when appropriate
 
-## Data Analysis
+## test the db 
 
 The project includes 8 simple SQL queries in `analytics.sql`.
 
