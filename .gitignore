@@ -1,0 +1,15 @@
+# Ignore CSV data files
+egypt_real_estate_listings.csv
+data/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyw
+.pytest_cache/
+
+# Ignore swap files
+*.swp
+
+# Environment variables
+.env
